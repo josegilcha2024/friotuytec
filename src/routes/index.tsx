@@ -152,7 +152,7 @@ function Index() {
                 className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-medium text-cyan-200 backdrop-blur-md"
               >
                 <Sparkles className="h-3.5 w-3.5" />
-                Servicio técnico profesional en refrigeración
+                El mejor servicio de los Valles del Tuy
               </motion.div>
 
               <motion.h1
